@@ -74,7 +74,7 @@ def generate(data, offline):
         if lang not in LANGUAGE_NAMES or set(local["apps"]) != set(projects):
             raise ValueError(f"Incomplete app or language list in {lang}")
         policies[lang] = {"intro": policy["intro"], "common": policy["common"], "apps": {
-            slug: {"name": local["apps"][slug]["name"], "paragraphs": items} for slug, items in policy["apps"].items()
+            slug: {"name": local["apps"][slug]["name"], "contact": data["contacts"][slug], "paragraphs": items} for slug, items in policy["apps"].items()
         }}
         for slug in projects:
             for view in ["home", "support"]:
