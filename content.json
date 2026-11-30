@@ -1,0 +1,669 @@
+{
+  "updated": "2026-11-30",
+  "projects": [
+    "music",
+    "song",
+    "sky",
+    "training",
+    "cube"
+  ],
+  "contacts": {
+    "music": "altos.birding7l@icloud.com",
+    "song": "altos.birding7l@icloud.com",
+    "sky": "teamofey1982@gmail.com",
+    "training": "teamofey1982@gmail.com",
+    "cube": "teamofey1982@gmail.com"
+  },
+  "references": {
+    "githubPages": "https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection",
+    "githubPrivacy": "https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement",
+    "gameCenter": "https://www.apple.com/legal/privacy/data/en/game-center/"
+  },
+  "locales": {
+    "ru": {
+      "ui": {
+        "siteTitle": "Приложения Тимофея Москаленко",
+        "apps": "Приложения",
+        "language": "Язык",
+        "features": "Возможности",
+        "support": "Поддержка",
+        "privacy": "Политика конфиденциальности",
+        "contact": "Написать в поддержку",
+        "updated": "Обновлено",
+        "developer": "Тимофей Москаленко",
+        "home": "Главная",
+        "skip": "К содержимому",
+        "appStore": "Открыть в App Store",
+        "privacyIntro": "Данные и разрешения",
+        "supportIntro": "Выберите приложение. В письме укажите его версию, версию iOS и что произошло.",
+        "credits": "Источники карты"
+      },
+      "apps": {
+        "music": {
+          "name": "Основы музыки",
+          "shortName": "Основы музыки",
+          "description": "Учитесь читать ноты, слышать интервалы и держать ритм. В голосовых заданиях приложение определяет высоту спетой ноты.",
+          "features": [
+            "Уроки по нотной грамоте и сольфеджио",
+            "Ритмические упражнения с нажатием и удержанием",
+            "Школьные задания и материалы по датам"
+          ],
+          "imageAlt": "Упражнение на чтение нот в скрипичном ключе, нота до.",
+          "help": "Если голосовое задание не слышит вас, проверьте доступ к микрофону в настройках iOS. Для обращения достаточно названия урока."
+        },
+        "song": {
+          "name": "Разбор песен",
+          "shortName": "Разбор песен",
+          "description": "Откройте свою запись и разбирайте её по частям. В плеере можно следить за текстом и аккордами, слушать дорожки и повторять фрагменты.",
+          "features": [
+            "Импорт аудио из файлов и медиатеки",
+            "Текст и аккорды рядом с плеером",
+            "Тюнер и локальный анализ записи"
+          ],
+          "imageAlt": "Плеер с демонстрационной песней «Вечер у реки» и кнопками дорожек.",
+          "help": "Если остановился разбор, укажите формат файла, этап и выбранную модель. Саму запись присылать необязательно."
+        },
+        "sky": {
+          "name": "Звёздное небо",
+          "shortName": "Звёздное небо",
+          "description": "Находите созвездия на вращаемой карте и учитесь узнавать все 88 по звёздам. Карта и уроки доступны офлайн.",
+          "features": [
+            "Интерактивная карта звёздного неба",
+            "Уроки и практика распознавания созвездий",
+            "Горизонт для вашего места и наведение по движению телефона"
+          ],
+          "imageAlt": "На тёмной карте выделен контур Ориона.",
+          "help": "Если карта неверно показывает горизонт, проверьте доступ к геопозиции. Укажите, включён ли гироскоп."
+        },
+        "training": {
+          "name": "Индивидуальные тренировки",
+          "shortName": "Тренировки",
+          "description": "Собирайте комплексы из каталога упражнений и занимайтесь по интервальному таймеру. Можно настроить длительность работы и отдыха и выбрать музыку.",
+          "features": [
+            "Силовые упражнения, кардио, растяжка и йога",
+            "Свои комплексы, интервалы и подборки музыки",
+            "История завершённых тренировок"
+          ],
+          "imageAlt": "Главный экран с четырьмя направлениями тренировок и разделом личных подборок.",
+          "help": "По вопросу о таймере укажите длительность работы и отдыха. Если не видно плейлиста, проверьте разрешение на доступ к медиатеке."
+        },
+        "cube": {
+          "name": "Алгоритмы F2L, OLL, PLL",
+          "shortName": "Кубик 3×3",
+          "description": "Разбирайте алгоритмы CFOP на интерактивном 3D-кубике, повторяйте ходы и измеряйте время сборки.",
+          "features": [
+            "Пошаговое воспроизведение алгоритмов F2L, OLL и PLL",
+            "Свои варианты алгоритмов и избранное",
+            "Тренировка с совместимым Bluetooth-кубиком"
+          ],
+          "imageAlt": "3D-кубик на экране пошагового воспроизведения алгоритма.",
+          "help": "Для вопроса о подключении укажите модель кубика и статус Bluetooth в приложении. MAC-адрес присылать не нужно."
+        }
+      },
+      "policy": {
+        "intro": "Эта политика описывает, какие данные используют приложения Тимофея Москаленко и этот сайт. У каждого приложения ниже есть собственный раздел с перечнем разрешений, внешних сервисов и способов удаления данных.",
+        "common": [
+          {
+            "title": "Хранение на устройстве",
+            "paragraphs": [
+              "Приложения работают без учётной записи разработчика, рекламы и встроенной аналитики. Данные приложений могут входить в резервную копию iOS в зависимости от настроек. Удаление приложения обычно удаляет его локальные данные. Резервными копиями, экспортированными файлами и данными у внешних сервисов вы управляете отдельно."
+            ]
+          },
+          {
+            "title": "Сайт",
+            "paragraphs": [
+              "Сайт размещён на GitHub Pages и доступен без входа. На страницах нет рекламных трекеров и встроенной аналитики. GitHub записывает IP-адрес посетителя для обеспечения безопасности."
+            ]
+          },
+          {
+            "title": "Письма в поддержку",
+            "paragraphs": [
+              "Если вы пишете разработчику, выбранный почтовый сервис передаёт ему ваш адрес, сообщение и приложенные файлы. Они используются для ответа и разбора вопроса. По адресу поддержки своего приложения можно запросить удаление переписки."
+            ]
+          }
+        ],
+        "apps": {
+          "music": [
+            "Ответы, результаты, настройки, школьные материалы, отметки и заметки сохраняются на устройстве. В голосовом задании микрофон используется для определения высоты звука на устройстве. Запись занятия не сохраняется и не передаётся. Ритмические задания используют нажатия на экран.",
+            "При доступном профиле Game Center приложение автоматически отправляет Apple идентификаторы достижений сольфеджио и процент их выполнения. Очередь отправки и идентификатор игрока хранятся локально. Занятия доступны без входа. Школьные задания, отдельные ответы и звук в Game Center не отправляются. Удаление приложения не удаляет достижения из профиля Apple.",
+            "Курсы можно импортировать из приложения «Файлы». Сайт по открытой вами ссылке из курса получает обычные сведения сетевого запроса. На устройствах со старой версией в локальном хранилище может сохраняться прежняя библиотека песен."
+          ],
+          "song": [
+            "Библиотека, импортированные записи, тексты, ноты, MIDI, разметка и результаты анализа хранятся на устройстве. Тюнер определяет высоту звука с микрофона без сохранения записи. С разрешения пользователя приложение импортирует выбранные локальные песни из медиатеки. Apple Speech распознаёт речь на устройстве, когда это доступно. Apple может загружать языковые ресурсы.",
+            "После импорта поиск текста может передать название песни, исполнителя и длительность в LRCLIB. Поиск обложки передаёт название и исполнителя в Apple iTunes Search. Этим сервисам аудиофайл не передаётся. Модели загружаются с GitHub Releases и Hugging Face, иногда через их сети доставки. Эти сервисы получают IP-адрес и сведения о запросе.",
+            "По команде «Определить песню» Shazam получает звуковой отпечаток отрывка записи. Поиск в Genius с личным токеном передаёт запрос сервису Genius. Токен хранится в Связке ключей устройства и удаляется на экране поиска текста. Песни можно удалять в библиотеке. Экспорт передаёт выбранные файлы указанному вами получателю."
+          ],
+          "sky": [
+            "Учебные результаты, ответы, собственные наборы и настройки хранятся на устройстве. Для горизонта приложение использует геопозицию, а для наведения гироскопом — датчики движения. Координаты и показания обрабатываются на устройстве и не записываются в историю. Доступ к геопозиции можно отозвать в настройках iOS.",
+            "При работе с Game Center Apple получает идентификаторы достижений, проценты их выполнения и лучшие результаты по сложности. Приложение использует идентификатор игрока для локальной очереди и показывает его имя. Если включена синхронизация уроков, GameKit сохраняет в вашем iCloud лучшие результаты уроков и идентификаторы изученных созвездий. Ответы, подробная история и имена наборов остаются на устройстве.",
+            "Сброс в настройках очищает локальный прогресс, настройки и очередь отправки и отключает синхронизацию. Копия в iCloud, ранее отправленные достижения и рекорды Apple сохраняются."
+          ],
+          "training": [
+            "Комплексы, избранное, настройки, последние 500 записей истории и выбор музыки для тренировок хранятся на устройстве. Приложение не отправляет историю тренировок разработчику. Историю можно очистить в настройках.",
+            "С разрешения пользователя приложение читает выбранные песни и плейлисты системной медиатеки. Для выбранных дорожек оно сохраняет названия, исполнителей и идентификаторы. По вашей команде приложение создаёт плейлист в медиатеке и добавляет выбранные песни. Такой плейлист управляется в приложении «Музыка», отдельно от данных тренировки. Доступ можно отозвать в настройках iOS."
+          ],
+          "cube": [
+            "Приложение работает офлайн. Его настройки, собственные алгоритмы и история тренировок и сборок сохраняются на устройстве. При подключении совместимого кубика приложение получает по Bluetooth ходы и состояние кубика, а для некоторых моделей также заряд и ориентацию.",
+            "Для повторного подключения сохраняется идентификатор последнего кубика и, при необходимости, его MAC-адрес. Приложение не отправляет эти сведения разработчику или сторонним сервисам. Разрешение Bluetooth можно отозвать в настройках iOS. Удаление приложения очищает его локальные данные."
+          ]
+        }
+      }
+    },
+    "en": {
+      "ui": {
+        "siteTitle": "Apps by Timofey Moskalenko",
+        "apps": "Apps",
+        "language": "Language",
+        "features": "Features",
+        "support": "Support",
+        "privacy": "Privacy policy",
+        "contact": "Email support",
+        "updated": "Updated",
+        "developer": "Timofey Moskalenko",
+        "home": "Home",
+        "skip": "Skip to content",
+        "appStore": "View on the App Store",
+        "privacyIntro": "Data and permissions",
+        "supportIntro": "Choose an app. In your email, include the app version, your iOS version and what happened.",
+        "credits": "Map credits"
+      },
+      "apps": {
+        "music": {
+          "name": "Music Fundamentals",
+          "shortName": "Music Fundamentals",
+          "description": "Learn to read notes, recognise intervals and keep time. In singing exercises, the app identifies the pitch you sing.",
+          "features": [
+            "Music reading and ear-training lessons",
+            "Rhythm exercises using taps and holds",
+            "School assignments and materials organised by date"
+          ],
+          "imageAlt": "A treble-clef note-reading exercise showing middle C.",
+          "help": "If a singing exercise cannot hear you, check microphone access in iOS Settings. The lesson title is enough to start a support request."
+        },
+        "song": {
+          "name": "Song Workshop",
+          "shortName": "Song Workshop",
+          "description": "Open a recording and practise it section by section. Follow the lyrics and chords in the player, listen to individual tracks and repeat a passage.",
+          "features": [
+            "Audio import from Files and your music library",
+            "Lyrics and chords alongside playback",
+            "Tuner and on-device audio analysis"
+          ],
+          "imageAlt": "The player showing a demo song and individual track controls.",
+          "help": "If analysis stops, include the file format, the stage that stopped and the selected model. You can describe the issue without sending a recording."
+        },
+        "sky": {
+          "name": "Starry Sky: 88 Constellations",
+          "shortName": "Starry Sky",
+          "description": "Find constellations on a rotating sky map and learn to recognise all 88 by their stars. The map and lessons work offline.",
+          "features": [
+            "Interactive star map",
+            "Constellation lessons and recognition exercises",
+            "A local horizon and pointing with the phone’s motion sensors"
+          ],
+          "imageAlt": "A dark sky map with Orion outlined.",
+          "help": "If the horizon looks wrong, check location access and mention whether the gyroscope is enabled."
+        },
+        "training": {
+          "name": "Individual Workouts",
+          "shortName": "Workouts",
+          "description": "Build routines from the exercise library and follow them with an interval timer. Set work and rest periods and choose music for each routine.",
+          "features": [
+            "Strength, cardio, stretching and yoga",
+            "Custom routines, intervals and music selections",
+            "A history of completed workouts"
+          ],
+          "imageAlt": "The home screen with four workout categories and a personal routines section.",
+          "help": "For timer issues, include your work and rest intervals. If a playlist is missing, check music library access."
+        },
+        "cube": {
+          "name": "F2L, OLL and PLL Algorithms",
+          "shortName": "Cube 3×3",
+          "description": "Explore CFOP algorithms on an interactive 3D cube, repeat moves and time your solves.",
+          "features": [
+            "Step-by-step F2L, OLL and PLL playback",
+            "Custom algorithms and favourites",
+            "Practice with a compatible Bluetooth cube"
+          ],
+          "imageAlt": "A 3D cube and the playback controls for stepping through an algorithm.",
+          "help": "For connection problems, include the cube model and the Bluetooth status shown in the app. You can omit its MAC address."
+        }
+      },
+      "policy": {
+        "intro": "This policy explains how Timofey Moskalenko’s apps and this website handle data. Each app has a section below covering its permissions, external services and deletion options.",
+        "common": [
+          {
+            "title": "Storage on your device",
+            "paragraphs": [
+              "The apps work without a developer account, advertising or embedded analytics. Depending on your settings, iOS backups may include app data. Deleting an app normally removes its local data. Backups, exported files and data already sent to external services are managed separately."
+            ]
+          },
+          {
+            "title": "Website",
+            "paragraphs": [
+              "This website is hosted on GitHub Pages and is accessible without signing in. Its pages contain no advertising trackers or embedded analytics. GitHub logs visitors’ IP addresses for security."
+            ]
+          },
+          {
+            "title": "Email support",
+            "paragraphs": [
+              "If you email the developer, your mail provider delivers your address, message and attachments. These are used to respond and investigate the issue. You can request deletion of correspondence using the support address for your app."
+            ]
+          }
+        ],
+        "apps": {
+          "music": [
+            "Answers, results, settings, school materials, completion marks and notes are stored on your device. During a singing exercise the microphone is used for on-device pitch detection. No session recording is saved or transmitted. Rhythm exercises use touches on the screen.",
+            "When a Game Center profile is available, the app automatically sends Apple solfege achievement IDs and completion percentages. The sending queue and player ID are kept locally. Lessons work without signing in. Individual answers, school assignments and audio are not sent to Game Center. Deleting the app leaves achievements in your Apple profile.",
+            "You can import courses through Files. When you open a link in a course, its destination receives the usual network request information. An older song library may still be present in local storage on upgraded devices."
+          ],
+          "song": [
+            "The library, imported recordings, lyrics, notes, MIDI, song sections and analysis results are stored on the device. The tuner measures microphone pitch without saving a recording. With permission the app imports selected local songs from your music library. When available, Apple Speech runs on the device. Apple may download language resources.",
+            "After import, a lyrics search may send the title, artist and duration to LRCLIB. An artwork search sends the title and artist to Apple iTunes Search. Neither lookup sends the audio file. Models download from GitHub Releases and Hugging Face, sometimes through their delivery networks. These services receive your IP address and request details.",
+            "When you choose Identify Recording, Shazam receives an audio fingerprint of a short excerpt. Searches using a personal Genius token send the query to Genius. The token stays in the device Keychain and can be removed in lyrics search. Songs can be deleted in the library. Export sends selected files to the destination you choose."
+          ],
+          "sky": [
+            "Lesson results, answers, custom sets and preferences are stored locally. The horizon uses location, and pointing uses motion sensors. Coordinates and sensor readings are processed on the device and are not recorded in your history. Location access can be revoked in iOS Settings.",
+            "When you use Game Center, Apple receives achievement IDs, completion percentages and your best scores by difficulty. The app uses the player ID for its local queue and displays the player name. If you enable lesson sync, GameKit stores your best lesson results and learned constellation IDs in your iCloud. Answers, detailed history and custom set names stay on the device.",
+            "Resetting the app in Settings clears local progress, preferences and the sending queue and turns off sync. The iCloud copy and previously submitted Apple achievements and scores are retained."
+          ],
+          "training": [
+            "Routines, favourites, settings, your last 500 workout records and music selections are stored on your device. The app does not send your workout history to the developer. You can clear history in the app’s settings.",
+            "With permission the app reads the songs and playlists you select in the system music library. It saves titles, artists and identifiers for the tracks you choose. At your request it can create a library playlist and add selected songs. Manage that playlist in Music separately from your workout data. Access can be revoked in iOS Settings."
+          ],
+          "cube": [
+            "The app works offline. Settings, your own algorithms and your practice and solve history are stored on your device. A connected smart cube sends its moves and state over Bluetooth. Some models also report battery level and orientation.",
+            "The app stores the last cube’s identifier and, for models that need it, its MAC address for reconnection. It does not send this information to the developer or an external service. You can revoke Bluetooth access in iOS Settings. Deleting the app removes its local data."
+          ]
+        }
+      }
+    },
+    "zh-Hans": {
+      "ui": {
+        "siteTitle": "Timofey Moskalenko 的应用",
+        "apps": "应用",
+        "language": "语言",
+        "features": "功能",
+        "support": "支持",
+        "privacy": "隐私政策",
+        "contact": "联系支持",
+        "updated": "更新日期",
+        "developer": "Timofey Moskalenko",
+        "home": "首页",
+        "skip": "跳到正文",
+        "appStore": "在 App Store 查看",
+        "privacyIntro": "数据与权限",
+        "supportIntro": "请选择应用。请在邮件中注明应用版本、iOS 版本，以及遇到的问题。",
+        "credits": "星图资料来源"
+      },
+      "apps": {
+        "music": {
+          "name": "音乐基础",
+          "shortName": "音乐基础",
+          "description": "学习识谱、辨别音程和掌握节奏。在视唱练习中，应用可以识别你唱出的音高。",
+          "features": [
+            "识谱和听音课程",
+            "通过点击和长按练习节奏",
+            "按日期整理的作业和课程资料"
+          ],
+          "imageAlt": "高音谱号识谱练习，画面上显示中央 C。",
+          "help": "如果视唱练习听不到你的声音，请在 iOS「设置」中检查麦克风权限。联系支持时只需说明课程名称。"
+        },
+        "song": {
+          "name": "歌曲工作室",
+          "shortName": "歌曲工作室",
+          "description": "打开自己的录音，逐段练习。你可以在播放器中查看歌词与和弦，单独聆听音轨，或反复练习某个片段。",
+          "features": [
+            "从「文件」或音乐资料库导入音频",
+            "播放时查看歌词与和弦",
+            "调音器和设备端音频分析"
+          ],
+          "imageAlt": "播放器中显示一首示例歌曲及各音轨的控制按钮。",
+          "help": "如果分析中断，请说明文件格式、中断的步骤和所选模型。无需附上录音。"
+        },
+        "sky": {
+          "name": "星空：学习88个星座",
+          "shortName": "星空",
+          "description": "转动星图寻找星座，学习根据恒星的排列辨认全部 88 个星座。星图和课程均可离线使用。",
+          "features": [
+            "交互式星图",
+            "星座课程与辨认练习",
+            "根据当前位置显示地平线，随手机转动调整视角"
+          ],
+          "imageAlt": "深色星图上勾勒出猎户座的轮廓。",
+          "help": "如果地平线显示异常，请检查定位权限，并说明是否开启了陀螺仪。"
+        },
+        "training": {
+          "name": "个性化训练",
+          "shortName": "体能训练",
+          "description": "从动作目录中编排训练计划，跟随间歇计时器练习。可以设置运动和休息时长，也可以为训练选择音乐。",
+          "features": [
+            "力量、有氧、拉伸和瑜伽",
+            "自定义训练组合、间歇和配乐",
+            "已完成训练的历史记录"
+          ],
+          "imageAlt": "首页显示四种训练类别和个人训练组合。",
+          "help": "如果计时器有问题，请说明运动和休息时长。如果找不到播放列表，请检查音乐资料库权限。"
+        },
+        "cube": {
+          "name": "F2L、OLL 和 PLL 魔方公式",
+          "shortName": "三阶魔方",
+          "description": "在交互式 3D 魔方上学习 CFOP 公式，重复练习转动步骤，并为还原过程计时。",
+          "features": [
+            "逐步播放 F2L、OLL 和 PLL 公式",
+            "保存自己的公式和收藏",
+            "连接兼容的蓝牙魔方进行练习"
+          ],
+          "imageAlt": "屏幕上显示 3D 魔方和逐步播放公式的控件。",
+          "help": "遇到连接问题时，请说明魔方型号和应用中显示的蓝牙状态。无需提供 MAC 地址。"
+        }
+      },
+      "policy": {
+        "intro": "本政策说明 Timofey Moskalenko 的应用和本网站如何处理数据。下方各应用的章节分别说明所需权限、使用的外部服务以及删除数据的方法。",
+        "common": [
+          {
+            "title": "设备上的存储",
+            "paragraphs": [
+              "这些应用无需注册开发者账户，且不含广告或内置分析工具。根据你的设置，iOS 备份可能包含应用数据。删除应用通常会清除其本地数据。备份、导出的文件及已发送给外部服务的数据需另行管理。"
+            ]
+          },
+          {
+            "title": "网站",
+            "paragraphs": [
+              "本网站托管在 GitHub Pages 上，无需登录即可浏览。网页中没有广告跟踪器或内置分析工具。GitHub 会出于安全目的记录访客的 IP 地址。"
+            ]
+          },
+          {
+            "title": "邮件支持",
+            "paragraphs": [
+              "如果你向开发者发送邮件，你的邮件服务商会将你的电子邮件地址、正文和附件发送给开发者。这些信息用于答复和排查问题。你可以通过对应应用的支持邮箱请求删除往来邮件。"
+            ]
+          }
+        ],
+        "apps": {
+          "music": [
+            "答案、成绩、设置、课程资料、作业完成记录和笔记均保存在设备上。视唱练习在设备上通过麦克风检测音高，不保存或传输练习录音。节奏练习使用屏幕触控。",
+            "在 Game Center 个人资料可用时，应用会自动向 Apple 发送视唱练耳成就的标识符和完成百分比。待发送队列和玩家标识符保存在本地。无需登录即可使用课程。单题答案、学校作业和音频不会发送至 Game Center。删除应用后，Apple 个人资料中的成就会保留。",
+            "你可以通过「文件」导入课程。打开课程中的链接时，目标网站会收到常规网络请求信息。在从旧版本升级的设备上，本地存储中可能仍有旧的歌曲资料库。"
+          ],
+          "song": [
+            "资料库、导入的录音、歌词、音符、MIDI、乐段标记和分析结果都保存在设备上。调音器利用麦克风检测音高，不保存录音。获得许可后，应用可从音乐资料库导入你选择的本地歌曲。Apple Speech 在支持的情况下在设备上进行语音识别。Apple 可能会下载语言资源。",
+            "导入后，歌词搜索可能会将曲名、艺人和时长发送给 LRCLIB。封面搜索会将曲名和艺人发送给 Apple iTunes Search。这些搜索不会发送音频文件。分析模型从 GitHub Releases 和 Hugging Face 下载，有时会经过其内容分发网络。这些服务会收到你的 IP 地址和请求信息。",
+            "选择识别录音时，Shazam 会收到一小段录音的音频指纹。使用个人 Genius 令牌进行搜索时，查询内容会发送给 Genius。令牌保存在设备钥匙串中，可在歌词搜索界面删除。你可以从资料库删除歌曲。导出功能会将所选文件发送到你指定的位置。"
+          ],
+          "sky": [
+            "课程成绩、答案、自定义星座集和设置保存在本地。地平线显示需要使用位置信息，指向功能则使用运动传感器。坐标和传感器读数仅在设备上处理，不写入历史记录。你可以在 iOS「设置」中撤销定位权限。",
+            "使用 Game Center 时，Apple 会收到成就标识符、完成百分比以及各难度下的最高成绩。应用使用玩家标识符管理本地待发送队列，并显示玩家名称。如果开启课程同步，GameKit 会在你的 iCloud 中保存每课的最佳成绩和已学星座的标识符。答案、详细历史和自定义星座集的名称保留在设备上。",
+            "在应用设置中重置会清除本地进度、偏好和待发送队列，并关闭同步。iCloud 中的副本、先前发送给 Apple 的成就和分数会保留。"
+          ],
+          "training": [
+            "训练组合、收藏、设置、最近 500 条训练历史和所选训练音乐保存在设备上。应用不会将训练历史发送给开发者。你可以在应用设置中清除历史记录。",
+            "获得许可后，应用可读取你从系统音乐资料库中选择的歌曲和播放列表，并保存所选音轨的名称、艺人和标识符。根据你的指令，应用可以在资料库中创建播放列表并添加所选歌曲。该列表可在「音乐」中单独管理。你可以在 iOS「设置」中撤销访问权限。"
+          ],
+          "cube": [
+            "应用可离线使用。设置、自定义公式、练习历史及还原记录保存在设备上。连接智能魔方时，魔方会通过蓝牙传输转动动作和当前状态。部分型号还会传输电量和方向。",
+            "为了再次连接，应用会保留最近连接的魔方标识符，必要时还会保留其 MAC 地址。这些信息不会发送给开发者或外部服务。你可以在 iOS「设置」中撤销蓝牙权限。删除应用会清除其本地数据。"
+          ]
+        }
+      }
+    },
+    "fr": {
+      "ui": {
+        "siteTitle": "Les apps de Timofey Moskalenko",
+        "apps": "Applications",
+        "language": "Langue",
+        "features": "Fonctionnalités",
+        "support": "Assistance",
+        "privacy": "Politique de confidentialité",
+        "contact": "Contacter l’assistance",
+        "updated": "Mise à jour",
+        "developer": "Timofey Moskalenko",
+        "home": "Accueil",
+        "skip": "Aller au contenu",
+        "appStore": "Voir sur l’App Store",
+        "privacyIntro": "Données et autorisations",
+        "supportIntro": "Choisissez une application. Dans votre message, précisez sa version, la version d’iOS et ce qui s’est passé.",
+        "credits": "Crédits de la carte"
+      },
+      "apps": {
+        "music": {
+          "name": "Les bases de la musique",
+          "shortName": "Solfège",
+          "description": "Apprenez à lire les notes, à reconnaître les intervalles et à garder le rythme. Dans les exercices de chant, l’app détermine la hauteur de la note chantée.",
+          "features": [
+            "Leçons de lecture musicale et de formation de l’oreille",
+            "Exercices de rythme par appuis brefs ou prolongés",
+            "Devoirs et supports de cours classés par date"
+          ],
+          "imageAlt": "Exercice de lecture en clé de sol avec la note do.",
+          "help": "Si un exercice de chant ne vous entend pas, vérifiez l’accès au micro dans Réglages. Le nom de la leçon suffit pour décrire le problème."
+        },
+        "song": {
+          "name": "Atelier de chansons",
+          "shortName": "Atelier de chansons",
+          "description": "Ouvrez un enregistrement et travaillez-le passage par passage. Suivez les paroles et les accords dans le lecteur, écoutez les pistes séparément et répétez un passage.",
+          "features": [
+            "Import audio depuis Fichiers et la bibliothèque musicale",
+            "Paroles et accords pendant la lecture",
+            "Accordeur et analyse audio sur l’appareil"
+          ],
+          "imageAlt": "Le lecteur affiche un morceau de démonstration et les commandes des pistes.",
+          "help": "Si l’analyse s’arrête, indiquez le format du fichier, l’étape et le modèle choisi. Vous pouvez décrire le problème sans joindre l’enregistrement."
+        },
+        "sky": {
+          "name": "Ciel étoilé : 88 constellations",
+          "shortName": "Ciel étoilé",
+          "description": "Explorez une carte du ciel que vous pouvez faire pivoter et apprenez à reconnaître les 88 constellations à partir de leurs étoiles. La carte et les leçons fonctionnent hors ligne.",
+          "features": [
+            "Carte du ciel interactive",
+            "Leçons et exercices de reconnaissance des constellations",
+            "Horizon local et pointage avec les capteurs du téléphone"
+          ],
+          "imageAlt": "Le contour d’Orion apparaît sur une carte du ciel sombre.",
+          "help": "Si l’horizon semble incorrect, vérifiez l’accès à votre position et précisez si le gyroscope est activé."
+        },
+        "training": {
+          "name": "Entraînements personnalisés",
+          "shortName": "Entraînements",
+          "description": "Composez vos séances à partir du catalogue d’exercices et suivez le minuteur. Réglez les intervalles d’effort et de repos et choisissez votre musique.",
+          "features": [
+            "Renforcement, cardio, étirements et yoga",
+            "Séances, intervalles et sélections musicales personnalisés",
+            "Historique des séances terminées"
+          ],
+          "imageAlt": "L’accueil présente quatre catégories d’entraînement et les séances personnelles.",
+          "help": "Pour un problème de minuteur, indiquez les durées d’effort et de repos. Si une playlist manque, vérifiez l’accès à la bibliothèque musicale."
+        },
+        "cube": {
+          "name": "Algorithmes F2L, OLL et PLL",
+          "shortName": "Cube 3×3",
+          "description": "Étudiez les algorithmes CFOP sur un cube 3D interactif, répétez les mouvements et chronométrez vos résolutions.",
+          "features": [
+            "Lecture pas à pas des algorithmes F2L, OLL et PLL",
+            "Algorithmes personnels et favoris",
+            "Entraînement avec un cube Bluetooth compatible"
+          ],
+          "imageAlt": "Un cube en 3D et les commandes de lecture pas à pas d’un algorithme.",
+          "help": "Pour un problème de connexion, indiquez le modèle du cube et l’état Bluetooth affiché dans l’app. Son adresse MAC n’est pas nécessaire."
+        }
+      },
+      "policy": {
+        "intro": "Cette politique décrit comment les applications de Timofey Moskalenko et ce site traitent les données. La rubrique de chaque application précise ses autorisations, les services externes utilisés et les possibilités de suppression.",
+        "common": [
+          {
+            "title": "Stockage sur l’appareil",
+            "paragraphs": [
+              "Les applications fonctionnent sans compte auprès du développeur, sans publicité et sans outil de mesure d’audience intégré. Selon vos réglages, les sauvegardes iOS peuvent inclure leurs données. Supprimer une application efface normalement ses données locales. Les sauvegardes, les fichiers exportés et les données déjà transmises à des services externes se gèrent séparément."
+            ]
+          },
+          {
+            "title": "Site web",
+            "paragraphs": [
+              "Ce site est hébergé sur GitHub Pages et accessible sans connexion. Ses pages ne contiennent ni traceurs publicitaires ni outil de mesure d’audience intégré. GitHub consigne les adresses IP des visiteurs à des fins de sécurité."
+            ]
+          },
+          {
+            "title": "Assistance par e-mail",
+            "paragraphs": [
+              "Si vous écrivez au développeur, votre service de messagerie lui transmet votre adresse, votre message et les pièces jointes. Ces éléments servent à vous répondre et à examiner le problème. Vous pouvez demander la suppression de la correspondance à l’adresse d’assistance de votre application."
+            ]
+          }
+        ],
+        "apps": {
+          "music": [
+            "Les réponses, les résultats, les réglages, les supports de cours, les devoirs marqués comme terminés et les notes sont stockés sur l’appareil. Lors d’un exercice de chant, le micro sert à mesurer la hauteur du son sur l’appareil. Aucune prise de son de la séance n’est enregistrée ni envoyée. Les exercices rythmiques utilisent les appuis sur l’écran.",
+            "Lorsqu’un profil Game Center est disponible, l’app envoie automatiquement à Apple les identifiants des réalisations de solfège et leur pourcentage de progression. La file d’envoi et l’identifiant du joueur restent sur l’appareil. Les leçons restent accessibles sans connexion à un compte. Les réponses individuelles, devoirs et sons ne sont pas envoyés à Game Center. La suppression de l’app conserve les réalisations sur votre profil Apple.",
+            "Les cours peuvent être importés depuis Fichiers. Si vous ouvrez un lien dans un cours, le site de destination reçoit les informations habituelles d’une requête réseau. Une ancienne bibliothèque de chansons peut subsister localement après une mise à jour."
+          ],
+          "song": [
+            "La bibliothèque, les enregistrements importés, les paroles, les notes, les fichiers MIDI, le découpage en sections et les résultats d’analyse restent sur l’appareil. L’accordeur mesure la hauteur du son du micro sans conserver d’enregistrement. Avec votre accord, l’app importe des morceaux locaux choisis dans votre bibliothèque musicale. Apple Speech reconnaît la parole sur l’appareil lorsque cette fonction est disponible. Apple peut télécharger des ressources linguistiques.",
+            "Après un import, la recherche de paroles peut envoyer le titre, l’artiste et la durée à LRCLIB. La recherche de pochette envoie le titre et l’artiste à Apple iTunes Search. Ces recherches ne transmettent pas le fichier audio. Les modèles sont téléchargés depuis GitHub Releases et Hugging Face, parfois par leurs réseaux de diffusion. Ces services reçoivent votre adresse IP et des informations sur la requête.",
+            "Lorsque vous demandez à identifier l’enregistrement, Shazam reçoit l’empreinte audio d’un court extrait. Une recherche Genius avec un jeton personnel transmet la requête à Genius. Le jeton est conservé dans le trousseau de l’appareil et peut être supprimé depuis la recherche de paroles. Vous pouvez supprimer les chansons dans la bibliothèque. L’export envoie les fichiers sélectionnés au destinataire de votre choix."
+          ],
+          "sky": [
+            "Les résultats, réponses, listes personnalisées et réglages sont stockés localement. La position sert à afficher l’horizon, les capteurs de mouvement à pointer le téléphone. Les coordonnées et les mesures sont traitées sur l’appareil sans être consignées dans l’historique. L’accès à la position se règle dans Réglages d’iOS.",
+            "Avec Game Center, Apple reçoit les identifiants des réalisations, les pourcentages de progression et les meilleurs scores par difficulté. L’app utilise l’identifiant du joueur pour sa file d’envoi locale et affiche son nom. Si vous activez la synchronisation des leçons, GameKit conserve dans votre iCloud vos meilleurs résultats par leçon et les identifiants des constellations apprises. Les réponses, l’historique détaillé et les noms de vos listes restent sur l’appareil.",
+            "La réinitialisation depuis les réglages efface la progression locale, les préférences et la file d’envoi, et désactive la synchronisation. La copie iCloud et les réalisations et scores déjà envoyés à Apple sont conservés."
+          ],
+          "training": [
+            "Les séances, les favoris, les réglages, les 500 dernières entrées de l’historique et les sélections musicales sont stockés sur l’appareil. L’app ne transmet pas votre historique au développeur. Vous pouvez l’effacer dans les réglages de l’app.",
+            "Avec votre accord, l’app lit les morceaux et playlists que vous choisissez dans la bibliothèque musicale du système. Elle conserve les titres, artistes et identifiants des pistes sélectionnées. À votre demande, elle peut créer une playlist dans la bibliothèque et y ajouter des morceaux. Cette playlist se gère dans Musique, séparément des données d’entraînement. Vous pouvez retirer l’autorisation dans Réglages d’iOS."
+          ],
+          "cube": [
+            "L’app fonctionne hors ligne. Les réglages, vos propres algorithmes et l’historique des entraînements et des résolutions sont stockés sur l’appareil. Un cube connecté transmet ses mouvements et son état par Bluetooth. Certains modèles transmettent aussi leur niveau de batterie et leur orientation.",
+            "L’app conserve l’identifiant du dernier cube et, si le modèle l’exige, son adresse MAC pour la reconnexion. Elle ne transmet ces données ni au développeur ni à un service tiers. L’autorisation Bluetooth peut être retirée dans Réglages d’iOS. Supprimer l’app efface ses données locales."
+          ]
+        }
+      }
+    },
+    "es": {
+      "ui": {
+        "siteTitle": "Apps de Timofey Moskalenko",
+        "apps": "Aplicaciones",
+        "language": "Idioma",
+        "features": "Funciones",
+        "support": "Soporte",
+        "privacy": "Política de privacidad",
+        "contact": "Escribir a soporte",
+        "updated": "Actualización",
+        "developer": "Timofey Moskalenko",
+        "home": "Inicio",
+        "skip": "Saltar al contenido",
+        "appStore": "Ver en el App Store",
+        "privacyIntro": "Datos y permisos",
+        "supportIntro": "Selecciona una aplicación. En tu correo, indica la versión de la app, la versión de iOS y qué ha ocurrido.",
+        "credits": "Créditos del mapa"
+      },
+      "apps": {
+        "music": {
+          "name": "Fundamentos de la música",
+          "shortName": "Fundamentos de la música",
+          "description": "Aprende a leer notas, reconocer intervalos y mantener el ritmo. En los ejercicios de canto, la app detecta la altura de la nota que cantas.",
+          "features": [
+            "Lecciones de lectura musical y educación auditiva",
+            "Ejercicios de ritmo con pulsaciones cortas y largas",
+            "Tareas y material de clase organizados por fecha"
+          ],
+          "imageAlt": "Ejercicio de lectura en clave de sol con la nota do.",
+          "help": "Si un ejercicio de canto no te oye, comprueba el permiso del micrófono en Ajustes de iOS. Basta con indicar el nombre de la lección."
+        },
+        "song": {
+          "name": "Taller de canciones",
+          "shortName": "Taller de canciones",
+          "description": "Abre una grabación y practícala por secciones. Sigue la letra y los acordes en el reproductor, escucha las pistas por separado y repite un pasaje.",
+          "features": [
+            "Importación de audio desde Archivos y la biblioteca musical",
+            "Letras y acordes durante la reproducción",
+            "Afinador y análisis de audio en el dispositivo"
+          ],
+          "imageAlt": "El reproductor muestra una canción de muestra y los controles de las pistas.",
+          "help": "Si el análisis se detiene, indica el formato del archivo, la etapa en que se detuvo y el modelo seleccionado. Puedes describir el problema sin adjuntar la grabación."
+        },
+        "sky": {
+          "name": "Cielo estrellado: 88 figuras",
+          "shortName": "Cielo estrellado",
+          "description": "Busca constelaciones en un mapa celeste que puedes girar y aprende a reconocer las 88 por sus estrellas. El mapa y las lecciones funcionan sin conexión.",
+          "features": [
+            "Mapa celeste interactivo",
+            "Lecciones y ejercicios de reconocimiento de constelaciones",
+            "Horizonte local y orientación con los sensores del teléfono"
+          ],
+          "imageAlt": "Orión aparece delineado sobre un mapa oscuro del cielo.",
+          "help": "Si el horizonte parece incorrecto, comprueba el permiso de ubicación e indica si está activado el giroscopio."
+        },
+        "training": {
+          "name": "Entrenamientos personalizados",
+          "shortName": "Entrenamientos",
+          "description": "Crea rutinas a partir del catálogo de ejercicios y síguelas con el temporizador. Ajusta los intervalos de trabajo y descanso y elige la música.",
+          "features": [
+            "Fuerza, cardio, estiramientos y yoga",
+            "Rutinas, intervalos y selecciones musicales a medida",
+            "Historial de entrenamientos completados"
+          ],
+          "imageAlt": "Pantalla principal con cuatro categorías de entrenamiento y una sección de rutinas personales.",
+          "help": "Para consultas sobre el temporizador, indica la duración del trabajo y del descanso. Si falta una lista de reproducción, comprueba el permiso de la biblioteca musical."
+        },
+        "cube": {
+          "name": "Algoritmos F2L, OLL y PLL",
+          "shortName": "Cubo 3×3",
+          "description": "Estudia los algoritmos CFOP con un cubo 3D interactivo, repite los movimientos y cronometra tus resoluciones.",
+          "features": [
+            "Reproducción paso a paso de F2L, OLL y PLL",
+            "Algoritmos propios y favoritos",
+            "Práctica con un cubo Bluetooth compatible"
+          ],
+          "imageAlt": "Cubo 3D y controles para recorrer un algoritmo movimiento a movimiento.",
+          "help": "Si falla la conexión, indica el modelo del cubo y el estado de Bluetooth que muestra la app. Puedes omitir la dirección MAC."
+        }
+      },
+      "policy": {
+        "intro": "Esta política explica cómo tratan los datos las aplicaciones de Timofey Moskalenko y este sitio web. Cada aplicación tiene un apartado con sus permisos, los servicios externos que utiliza y las opciones para eliminar datos.",
+        "common": [
+          {
+            "title": "Almacenamiento en el dispositivo",
+            "paragraphs": [
+              "Las aplicaciones funcionan sin cuenta del desarrollador, publicidad ni herramientas de analítica integradas. Según tus ajustes, las copias de seguridad de iOS pueden incluir datos de las apps. Al eliminar una app, normalmente se borran sus datos locales. Las copias de seguridad, los archivos exportados y los datos ya enviados a servicios externos se gestionan por separado."
+            ]
+          },
+          {
+            "title": "Sitio web",
+            "paragraphs": [
+              "Este sitio se aloja en GitHub Pages y se puede consultar sin iniciar sesión. Sus páginas no incluyen rastreadores publicitarios ni herramientas de analítica. GitHub registra las direcciones IP de los visitantes por motivos de seguridad."
+            ]
+          },
+          {
+            "title": "Correo de soporte",
+            "paragraphs": [
+              "Si escribes al desarrollador, tu servicio de correo le entrega tu dirección, el mensaje y los archivos adjuntos. Estos datos se utilizan para responder e investigar el problema. Puedes solicitar la eliminación de la correspondencia en la dirección de soporte de tu aplicación."
+            ]
+          }
+        ],
+        "apps": {
+          "music": [
+            "Las respuestas, los resultados, los ajustes, el material escolar, las marcas de tareas completadas y las notas se guardan en el dispositivo. En los ejercicios de canto, el micrófono se usa para detectar la altura del sonido en el propio dispositivo. No se guarda ni se transmite una grabación de la sesión. Los ejercicios de ritmo utilizan las pulsaciones en la pantalla.",
+            "Si hay un perfil de Game Center disponible, la app envía automáticamente a Apple los identificadores de los logros de solfeo y sus porcentajes de progreso. La cola de envío y el identificador del jugador se guardan localmente. Las lecciones funcionan sin iniciar sesión. Las respuestas individuales, las tareas escolares y el audio no se envían a Game Center. Al eliminar la app, los logros permanecen en tu perfil de Apple.",
+            "Puedes importar cursos desde Archivos. Al abrir un enlace de un curso, el sitio de destino recibe la información habitual de una solicitud de red. Tras actualizar una versión antigua, puede permanecer una biblioteca de canciones anterior en el almacenamiento local."
+          ],
+          "song": [
+            "La biblioteca, las grabaciones importadas, las letras, las notas, los archivos MIDI, las secciones y los resultados del análisis se guardan en el dispositivo. El afinador detecta la altura del sonido del micrófono sin guardar la grabación. Con permiso, la app importa las canciones locales seleccionadas de la biblioteca musical. Apple Speech reconoce la voz en el dispositivo cuando está disponible. Apple puede descargar recursos de idioma.",
+            "Después de la importación, la búsqueda de letras puede enviar el título, el artista y la duración a LRCLIB. La búsqueda de carátulas envía el título y el artista a Apple iTunes Search. Estas búsquedas no envían el archivo de audio. Los modelos se descargan de GitHub Releases y Hugging Face, en ocasiones a través de sus redes de distribución. Estos servicios reciben tu dirección IP y datos de la solicitud.",
+            "Al elegir identificar la grabación, Shazam recibe una huella acústica de un fragmento breve. Una búsqueda con un token personal de Genius envía la consulta a Genius. El token se guarda en el llavero del dispositivo y se puede eliminar desde la búsqueda de letras. Puedes borrar canciones de la biblioteca. Al exportar, los archivos seleccionados se envían al destino que elijas."
+          ],
+          "sky": [
+            "Los resultados de las lecciones, las respuestas, los conjuntos personalizados y los ajustes se guardan localmente. El horizonte utiliza la ubicación y la orientación del teléfono utiliza sus sensores de movimiento. Las coordenadas y las lecturas se procesan en el dispositivo y no se guardan en el historial. Puedes revocar el permiso de ubicación en Ajustes de iOS.",
+            "Al usar Game Center, Apple recibe los identificadores de los logros, los porcentajes de progreso y las mejores puntuaciones por dificultad. La app utiliza el identificador del jugador para su cola local y muestra su nombre. Si activas la sincronización de lecciones, GameKit guarda en tu iCloud los mejores resultados de cada lección y los identificadores de las constelaciones aprendidas. Las respuestas, el historial detallado y los nombres de los conjuntos quedan en el dispositivo.",
+            "Restablecer la app desde sus ajustes borra el progreso local, las preferencias y la cola de envío y desactiva la sincronización. Se conservan la copia en iCloud y los logros y puntuaciones enviados anteriormente a Apple."
+          ],
+          "training": [
+            "Las rutinas, los favoritos, los ajustes, las últimas 500 entradas del historial y las selecciones de música se guardan en el dispositivo. La app no envía el historial de entrenamientos al desarrollador. Puedes borrarlo en los ajustes de la app.",
+            "Con permiso, la app lee las canciones y listas de reproducción que seleccionas en la biblioteca musical del sistema. Guarda los títulos, artistas e identificadores de las pistas elegidas. Si lo solicitas, puede crear una lista en la biblioteca y añadir las canciones seleccionadas. Esa lista se gestiona en Música, aparte de los datos de entrenamiento. Puedes revocar el permiso en Ajustes de iOS."
+          ],
+          "cube": [
+            "La app funciona sin conexión. Los ajustes, tus algoritmos y el historial de prácticas y resoluciones se guardan en el dispositivo. Un cubo conectado transmite por Bluetooth sus movimientos y su estado. Algunos modelos también comunican la carga de la batería y la orientación.",
+            "La app conserva el identificador del último cubo y, si el modelo lo necesita, su dirección MAC para volver a conectarse. No envía estos datos al desarrollador ni a servicios externos. Puedes revocar el permiso de Bluetooth en Ajustes de iOS. Al eliminar la app se borran sus datos locales."
+          ]
+        }
+      }
+    }
+  }
+}
